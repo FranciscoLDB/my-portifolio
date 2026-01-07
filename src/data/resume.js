@@ -67,24 +67,10 @@ export const data = {
     ],
     projects: [
       {
-        title: "Arquitetura Cloud-Native",
-        description: "Arquitetura serverless na AWS utilizando Lambda e API Gateway para endpoints seguros e escaláveis.",
-        tech: ["AWS Lambda", "API Gateway", "Terraform"],
-        repoUrl: "https://github.com/franciscoldb/repo-1",
-        liveUrl: "https://projeto-live.com"
-      },
-      {
         title: "SaaS Dashboard Full Stack",
         description: "Dashboard administrativo responsivo com autenticação JWT, gráficos em tempo real e backend em Node.js.",
         tech: ["React", "TypeScript", "Node.js", "PostgreSQL"],
-        repoUrl: "https://github.com/franciscoldb/repo-2",
-        liveUrl: "#"
-      },
-      {
-        title: "Orquestrador de Dados",
-        description: "Solução de engenharia de dados para processamento em batch integrando serviços REST e bancos relacionais.",
-        tech: ["Python", "ETL", "SQL", "Docker"],
-        repoUrl: "https://github.com/franciscoldb/repo-3",
+        repoUrl: "https://github.com/franciscoldb/dashboard-saas",
         liveUrl: "#"
       }
     ],
@@ -166,24 +152,10 @@ export const data = {
     ],
     projects: [
       {
-        title: "Cloud-Native Architecture",
-        description: "Serverless architecture on AWS using Lambda and API Gateway for secure and scalable endpoints.",
-        tech: ["AWS Lambda", "API Gateway", "Terraform"],
-        repoUrl: "https://github.com/franciscoldb/repo-1",
-        liveUrl: "https://projeto-live.com"
-      },
-      {
         title: "SaaS Dashboard Full Stack",
         description: "Responsive admin dashboard with JWT authentication, real-time charts, and Node.js backend.",
         tech: ["React", "TypeScript", "Node.js", "PostgreSQL"],
-        repoUrl: "https://github.com/franciscoldb/repo-2",
-        liveUrl: "#"
-      },
-      {
-        title: "Data Pipeline Orchestrator",
-        description: "Data engineering solution for batch processing integrating REST services and relational databases.",
-        tech: ["Python", "ETL", "SQL", "Docker"],
-        repoUrl: "https://github.com/franciscoldb/repo-3",
+        repoUrl: "https://github.com/franciscoldb/dashboard-saas",
         liveUrl: "#"
       }
     ],
@@ -265,24 +237,10 @@ export const data = {
     ],
     projects: [
       {
-        title: "Architecture Cloud-Native",
-        description: "Architecture serverless sur AWS utilisant Lambda et API Gateway pour des endpoints sécurisés et évolutifs.",
-        tech: ["AWS Lambda", "API Gateway", "Terraform"],
-        repoUrl: "https://github.com/franciscoldb/repo-1",
-        liveUrl: "https://projeto-live.com"
-      },
-      {
         title: "Dashboard SaaS Full Stack",
         description: "Tableau de bord administratif réactif avec authentification JWT, graphiques en temps réel et backend Node.js.",
         tech: ["React", "TypeScript", "Node.js", "PostgreSQL"],
-        repoUrl: "https://github.com/franciscoldb/repo-2",
-        liveUrl: "#"
-      },
-      {
-        title: "Orchestrateur de Données",
-        description: "Solution d'ingénierie des données pour le traitement par lots intégrant des services REST et des bases de données relationnelles.",
-        tech: ["Python", "ETL", "SQL", "Docker"],
-        repoUrl: "https://github.com/franciscoldb/repo-3",
+        repoUrl: "https://github.com/franciscoldb/dashboard-saas",
         liveUrl: "#"
       }
     ],
